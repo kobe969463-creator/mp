@@ -127,16 +127,8 @@ footer a{color:var(--ink);font-weight:500}
 </head>
 <body>
 <!--rk-bar:bar--><div class="rk-bar" role="navigation" data-rk data-rk-bar aria-label="智启代码网站"><a class="rk-bar__name" href="https://zhiqicode.com/" data-page-name="首页"><span translate="no">智启代码</span><span class="rk-bar__role">· 定制开发</span></a><span class="rk-bar__links"><a href="https://zhiqicode.com/work/" data-page-name="案例" aria-current="true">案例</a><a href="https://zhiqicode.com/handover/" data-page-name="交付与售后">交付与售后</a></span></div><!--/rk-bar:bar-->
-<!--
-THESIS: 客户点开第一眼就是小程序在手机里自己动起来，不是一页卖点介绍；不做「大标题 + 三张功能卡」那种模板落地页。
-OWN-WORLD: 沿用 Rick 作品集的藏青 #06082f + 白纸、General Sans + 苹方、细线列表和胶囊按钮；颜色只留给手机里的小程序。
-STORY: 看懂这是个什么小程序 → 看它跑一单 → 自己点一下试用户端 / 商家后台 → 翻截图和功能清单确认后台管得了。
-FIRST VIEWPORT: 藏青顶栏（案例切换）、店名 + 类型，下面一台占满剩余高度的手机在循环播录屏；吸底两个按钮「自己点一下试试」「看商家后台」。
-FORM: 在已有作品集视觉里延伸的手机样机展示页（不另起视觉世界，没跑方向抽签）。
-FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
--->
 <header class="hero">
-  <nav class="top" aria-label="小程序案例"><a class="top__brand" href="../">Rick<span>的小程序案例</span></a><span class="top__nav"><a href="../diancan/" aria-current="page">点餐</a><a href="../shangcheng/">商城</a><a href="../yuyue/">预约</a><a href="../daodian/">订座</a></span></nav>
+  <nav class="top" aria-label="小程序案例"><a class="top__brand" href="../">智启代码<span> · 小程序案例</span></a><span class="top__nav"><a href="../diancan/" aria-current="page">点餐</a><a href="../shangcheng/">商城</a><a href="../yuyue/">预约</a><a href="../daodian/">订座</a></span></nav>
   <div class="hero__grid">
     <div>
       <h1>A 店<small>点餐 + 会员储值小程序</small></h1>
@@ -159,7 +151,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   <div class="intro"><p class="lede">顾客扫桌上的码点单、充值当会员；老板在手机上接单、出餐、改菜单。</p><p class="fits"><b>适合</b>　粉面馆、小吃店、奶茶咖啡、零食店、轻食外卖</p></div>
   <section aria-labelledby="h-shots">
     <div class="shots__head"><h2 id="h-shots">几个关键页面</h2><span class="shots__hint">左右滑 · 8 张</span></div>
-    <div class="strip"><figure><img src="shots/01.webp" alt="点餐首页" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>点餐首页</b>左边分类、右边菜，主推的带图，堂食自取外卖一键切</figcaption></figure><figure><img src="shots/02.webp" alt="选辣度、加料" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>选辣度、加料</b>半屏弹出来选，不用跳页</figcaption></figure><figure><img src="shots/03.webp" alt="购物车" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>购物车</b>会员价省了多少直接写出来</figcaption></figure><figure><img src="shots/04.webp" alt="余额付款" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>余额付款</b>仿微信支付的确认层，演示不扣钱</figcaption></figure><figure><img src="shots/05.webp" alt="取餐号和进度" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>取餐号和进度</b>后厨每走一步，顾客这边跟着变</figcaption></figure><figure><img src="shots/06.webp" alt="会员储值" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>会员储值</b>充 200 送 30，最划算那档标出来</figcaption></figure><figure><img src="shots/07.webp" alt="商家后台" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>商家后台</b>待接单放最上面，下面是今天的账</figcaption></figure><figure><img src="shots/08.webp" alt="订单看板" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>订单看板</b>备注黄底大字，后厨不会看漏</figcaption></figure></div>
+    <div class="strip"><figure><img src="shots/01.webp" alt="点餐首页" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>点餐首页</b>左边分类、右边菜，主推的带图，堂食自取外卖一键切</figcaption></figure><figure><img src="shots/02.webp" alt="选辣度、加料" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>选辣度、加料</b>半屏弹出来选，不用跳页</figcaption></figure><figure><img src="shots/03.webp" alt="购物车" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>购物车</b>会员价省了多少直接写出来</figcaption></figure><figure><img src="shots/04.webp" alt="余额付款" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>余额付款</b>微信支付样式的确认层，此页面不扣款</figcaption></figure><figure><img src="shots/05.webp" alt="取餐号和进度" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>取餐号和进度</b>后厨每走一步，顾客这边跟着变</figcaption></figure><figure><img src="shots/06.webp" alt="会员储值" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>会员储值</b>充 200 送 30，最划算那档标出来</figcaption></figure><figure><img src="shots/07.webp" alt="商家后台" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>商家后台</b>待接单放最上面，下面是今天的账</figcaption></figure><figure><img src="shots/08.webp" alt="订单看板" width="250" height="541" loading="lazy" decoding="async"><figcaption><b>订单看板</b>备注黄底大字，后厨不会看漏</figcaption></figure></div>
   </section>
   <section class="sides">
     <div><h2>顾客这边</h2><ul class="feat"><li><b>左边分类、右边菜品</b><span>滑到哪类，左边就跟到哪类</span></li><li><b>辣度、加料一次选好</b><span>半屏弹出来选，不用跳页</span></li><li><b>堂食、自取、外卖</b><span>一个开关切换，外卖选地址</span></li><li><b>会员价、余额付款</b><span>余额不够会提示先充值</span></li><li><b>取餐号和出餐进度</b><span>后厨出好餐，顾客这边马上变「请取餐」</span></li><li><b>充值送钱、攒积分</b><span>充 200 送 30 这种档位随你定</span></li></ul><a class="side__link" href="app/">试用户端 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
@@ -168,7 +160,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   <section class="note">
     <h2>按你的店来改</h2>
     <p>菜单、规格、配送范围、充值档位、积分规则都按你的店来定。要电脑上用的后台、要分店，也能做，聊需求的时候说一声。</p>
-    <p>这个案例是用 uni-app 写的真小程序代码，网页试玩版和微信小程序是同一套代码编出来的。正式上线要用你自己的小程序账号提交微信审核。店名、商品和数据都是虚构的，付款是模拟的，随便点。</p>
+    <p>这个案例是用 uni-app 写的真小程序代码，网页试玩版和微信小程序用的是同一套代码。正式上线要用你自己的小程序账号提交微信审核。试玩时付款不扣款。</p>
   </section>
   <section>
     <h2>另外两个案例</h2>
@@ -176,7 +168,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   </section>
   <section class="contact" aria-labelledby="h-contact"><h2 id="h-contact">想做一个类似的</h2><p class="contact__lead">加微信，说说你的店和想要的功能，按你的生意来改。</p><p class="wx"><span data-copy-text>微信：<span translate="no">business_rick</span></span><button class="wx__btn" type="button" data-copy="business_rick" aria-label="复制微信号 business_rick">复制</button></p></section>
   <!--rk-bar:next--><div class="rk-next" data-rk><a href="https://zhiqicode.com/handover/" data-page-name="交付与售后"><span class="rk-next__txt"><span class="rk-next__title">交付与售后</span><span class="rk-next__sub">钱怎么付、售后管多久、交付时拿到什么，还有能点开试的说明文档和答疑机器人</span></span><span class="rk-next__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div><!--/rk-bar:next-->
-<footer><span>Rick · 独立开发者</span><a href="https://zhiqicode.com/">看网站、App 等其他作品 →</a></footer>
+<footer><span>智启代码 · 软件定制</span><a href="https://zhiqicode.com/">看网站、App 等其他作品 →</a></footer>
 </main>
 <script>
 (function(){
